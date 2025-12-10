@@ -1,0 +1,16 @@
+What is Observability?
+Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs. In software, observability generally refers to the ability to understand a complex system's internal state based on the data it produces, such as logs, metrics, and traces. It allows engineering teams to ask new questions about their system without having to instrument new code.
+
+The Three Pillars of Observability
+1. Logs: Discrete events that happen over time (e.g., "Error connected to DB at 10:00 AM"). Logs are easy to generate but can be expensive to store and hard to analyze at scale.
+2. Metrics: Aggregated numerical data measured over intervals of time (e.g., "CPU usage is 80%", "Request latency p95 is 200ms"). Metrics are cheap to store and great for dashboards and alerting.
+3. Traces: Represent the lifecycle of a request as it flows through a distributed system. Traces show the path of a request across microservices, helping to pinpoint where latency or errors occur.
+
+Retrieval-Augmented Generation (RAG)
+RAG is an AI framework for retrieving facts from an external knowledge base to ground large language models (LLMs) on the most accurate, up-to-date information and to give them insight into users' private data.
+RAG has two phases:
+1. Retrieval: The user's query is converted into a vector embedding and compared against a vector database of documents to find relevant context.
+2. Generation: The relevant context is appended to the user's prompt, and the LLM generates an answer based on that information.
+
+OpenTelemetry
+OpenTelemetry (OTel) is an open-source observability framework for cloud-native software. It provides a standard set of APIs, libraries, and agents to capture distributed traces and metrics from your application. It is vendor-neutral and supports exporting data to many backends like Prometheus, Jaeger, Tempo, and commercial APM tools.
